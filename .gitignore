@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+local.properties
+.env
+.env.*
+!.env.example
+*.iml
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+output.json
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs / temp
+*.log
+
+# Auto-generated skill registry
+.atl/
